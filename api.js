@@ -51,7 +51,7 @@ for (let i = 0; i < extensions.length; i++) {
         description.textContent = extension.description;
         menu.appendChild(description);
 
-        xmlHttp.open("GET", `https://skybuilder.synology.me/builder-extensions/downloads/?extension=${extension.id}`, false);
+        xmlHttp.open("GET", `https://skybuilder1717.ru/builder-extensions/downloads/?extension=${extension.id}`, false);
         xmlHttp.send(null);
         const downloads = document.createElement('p');
         downloads.textContent = xmlHttp.responseText + " Downloads";
@@ -90,7 +90,7 @@ for (let i = 0; i < extensions.length; i++) {
             buttons.appendChild(copyBtn);
             menu.appendChild(buttons);
             document.body.appendChild(menu);
-            fetch(`https://skybuilder.synology.me/builder-extensions/download/?extension=${extension.id}`);
+            fetch(`https://skybuilder1717.ru/builder-extensions/download/?extension=${extension.id}`);
         }
         copyBtn.appendChild(copy);
         buttons.appendChild(copyBtn);
