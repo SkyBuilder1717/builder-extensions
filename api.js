@@ -51,7 +51,7 @@ for (let i = 0; i < extensions.length; i++) {
         description.textContent = extension.description;
         menu.appendChild(description);
 
-        xmlHttp.open("GET", `https://skybuilder1717.ru/builder-extensions/downloads/?extension=${extension.id}`, false);
+        xmlHttp.open("GET", `https://extensions.skybuilder1717.ru/api/downloads/?extension=${extension.id}`, false);
         xmlHttp.send(null);
         const downloads = document.createElement('p');
         downloads.textContent = xmlHttp.responseText + " Downloads";
