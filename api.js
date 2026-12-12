@@ -84,13 +84,13 @@ for (let i = 0; i < extensions.length; i++) {
         const copy = document.createElement('a');
         copy.textContent = "Copy URL";
         copy.onclick = () => {
-            navigator.clipboard.writeText(`https://skybuilder-extensions.vercel.app/extensions/${extension.id}.js`);
+            navigator.clipboard.writeText(`https://extensions.skybuilder1717.ru/extensions/${extension.id}.js`);
             copy.textContent = "Copied!"
             copyBtn.appendChild(copy);
             buttons.appendChild(copyBtn);
             menu.appendChild(buttons);
             document.body.appendChild(menu);
-            fetch(`https://skybuilder1717.ru/builder-extensions/download/?extension=${extension.id}`);
+            fetch(`https://extensions.skybuilder1717.ru/api/download/?extension=${extension.id}`);
         }
         copyBtn.appendChild(copy);
         buttons.appendChild(copyBtn);
